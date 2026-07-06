@@ -1,0 +1,11 @@
+# Documenti riservati
+*.docx
+proposta_sogesi.txt
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
